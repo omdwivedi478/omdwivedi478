@@ -1,6 +1,6 @@
 👋 Hi, I'm Om Dwivedi
 
-🎓 B.Tech CSE (AIML) Student
+🎓 B.Tech CSE (AIML) Student om 
 💻 Passionate about Backend Development & Machine Learning
 🚀 Currently learning Python, DSA & System Design
 🎯 Goal: 15LPA+ Software Developer 🚀
